@@ -27911,8 +27911,10 @@ under it or not by what a cell had counted -- so a frame of one light chooses as
   it: a path that leaves a matte surface, bends through the glass and meets a lamp is given its full weight,
   beside the shadow ray that already passes glass. With that light left out (an experiment, not kept) the
   mean falls 0.2% in k39 and 0.01% in k00, and relMSE at 16 paths goes from 1.11 to 1.02: those paths carry
-  next to nothing. What is left is on the knight itself, from the eye -- most likely the lamps seen through
-  it, each a few pixels of a radiance of hundreds; not looked into. athenea-research's ways for such paths
+  next to nothing. What is left is on the knight itself and was not looked into: the brightest pixel reads
+  513 in blue at 16 paths, by power as by the rest and with no bounce as with three, where the spot's
+  radiance is 900 and the reference's most is 37; passes of one path, which give each path its own place in
+  the pixel, read the same relMSE. athenea-research's ways for such paths
   (a roughness that grows along the path, a bound on those hits alone, manifold next event estimation) are
   all for the case the measure ruled out.
 - A dome seen through an opening is still sampled by the cosine over the whole hemisphere; athenea-research
