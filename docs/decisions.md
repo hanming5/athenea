@@ -27925,6 +27925,10 @@ under it or not by what a cell had counted -- so a frame of one light chooses as
   and still gains (the test), but a cell's size by what the camera sees was not tried, nor counts in several
   sizes, the finer taking the coarser's as its prior (athenea-research's proposal).
 - Vulkan and CUDA: not run. The laptop's copy of the sources was deleted on 1 Dec to make room.
-- `athenea view` has no option nor panel row for it; it takes the default. The MCP tools do not name it.
+- `athenea view` takes it as an option and has no panel row for it.
 - The whole suite: only the tests named above.
+
+**Where there is nothing to gain it loses nothing.** A stage open to a sky and a sun (`[repeat]`'s, 2 bounces)
+and the QA materials stage (3 bounces), 16 paths against 1024: 27.52 / 27.51 / 27.51 dB and 37.24 / 37.24 /
+37.23 by power, reach and what was seen, the means the same to the fifth figure.
 

@@ -825,6 +825,7 @@ están en §5.
 | `--frames` | entero | `0` | cierra tras tantos frames e imprime sus tiempos; 0 corre hasta que se cierre la ventana |
 | `--light-samples` | entero | `1` | 1 es interactivo |
 | `--choose-lights` | flag | apagado | una luz por muestra, elegida por potencia |
+| `--light-choice` | `power`, `reach`, `seen` | `seen` | rt: `athenea:lightChoice` (§4) |
 | `--mesh-antialias` | `0`, `4`, `8`, `16` | `4` | raster: `athenea:meshAntialias`, muestras por píxel de las que se resuelven los bordes de las mallas; 0 es una muestra por píxel |
 | `--path-samples` | entero | `1` | rt: caminos por píxel y frame |
 | `--path-bounces` | entero | `4` | atravesar un vidrio no es un rebote, hasta 8 por camino |
