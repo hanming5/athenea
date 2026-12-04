@@ -27926,7 +27926,12 @@ under it or not by what a cell had counted -- so a frame of one light chooses as
   sizes, the finer taking the coarser's as its prior (athenea-research's proposal).
 - Vulkan and CUDA: not run. The laptop's copy of the sources was deleted on 1 Dec to make room.
 - `athenea view` takes it as an option and has no panel row for it.
-- The whole suite: only the tests named above.
+- The four tests labelled slow (`tx_gate_corvette`, `catcher_gate_corvette`, `matx_gate`, `matx_sampled`): not run with it.
+
+**The suite, Metal, with `seen` the default** (`ctest -LE slow`, 574 tests, 3857 s): 566 pass, and the eight
+that do not are the eight main had (17 Nov, 22-23 Nov) -- 78, 131, 132, 367, 415, 500, `sheet_glass_draws_whole`
+and `tx_conversions_render_like_the_mesh` -- at the same assertions with the same values, two of them moved in
+the eighth figure.
 
 **Where there is nothing to gain it loses nothing.** A stage open to a sky and a sun (`[repeat]`'s, 2 bounces)
 and the QA materials stage (3 bounces), 16 paths against 1024: 27.52 / 27.51 / 27.51 dB and 37.24 / 37.24 /
