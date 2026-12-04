@@ -34,8 +34,9 @@ whole `ctest` has not been run on the merged tree with each backend.
   lays at the point and by how much of it the image's own paths have seen
   get through. A lamp in a room under a sky was asked for twice in a hundred
   samples; sixteen paths now draw what sixty-four did not (12 to 24 dB
-  before the denoiser, 31.7 to 34.3 and 27.3 to 28.2 after, the same
-  seconds). For 2 to 16 lights, with no light tree and no medium.
+  before the denoiser on a flat Sponza with its lamps; on the textured one,
+  32 paths, 16 to 28 dB before it and 32 to 34 after, for a twentieth more
+  time at eight bounces). For 2 to 16 lights, with no light tree and no medium.
 
 ## 0.5.0 — 2026-11-08
 

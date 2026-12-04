@@ -27859,6 +27859,20 @@ knight, some six thousand times their reference, the same by reach and by what w
 glass that meet a lamp, which no choice of light touches. Drawn twice, k00 is the same floats and k39 is
 1e-11 of relMSE apart: the one pixel that is a load's (22 Nov), as by power.
 
+**The stage with its textures, as it is shot** (Sponza with its lamps, the four views not taken, 960x540, 32
+paths in passes of 8, 8 bounces, against 512 paths denoised; a, b, k10, k45):
+
+| | by power | by what was seen |
+|---|---|---|
+| display PSNR, dB | 16.86, 16.50, 16.86, 16.36 | 28.65, 27.44, 30.03, 26.14 |
+| denoised, dB | 32.69, 30.86, 33.79, 29.79 | 34.90, 32.89, 36.44, 31.51 |
+| denoised, SSIM | 0.918, 0.885, 0.920, 0.864 | 0.958, 0.945, 0.960, 0.933 |
+| denoised, relMSE | 0.0072, 0.0158, 0.0027, 0.380 | 0.0021, 0.0045, 0.0012, 0.218 |
+| seconds a view | 10.1 to 10.9 | 10.9 to 11.5 |
+
+Ten to thirteen decibels before the denoiser and two after it, for a twentieth more time at eight bounces (it
+was a fiftieth at three): every vertex reads the lights twice and counts.
+
 **A found scene gains little.** Sponza with its lamps shot along the 20 views of its walk (`neural-scene shoot
 --light-choice`), 960x540, 3 bounces, denoised; four views not taken against the stage path traced with 512
 paths and 8 bounces; PSNR and SSIM of k10, k45, a, b:
