@@ -27907,7 +27907,14 @@ under it or not by what a cell had counted -- so a frame of one light chooses as
   was a choice made by the wrong measure; the ceiling above says a learned visibility adds half a decibel to
   the counts. NIRC's control variate is for the indirect light, 5% of this stage's; where a stage's bounces
   carry more it is the one to measure next.
-- The paths through glass that meet a lamp: k39's relMSE, by any choice.
+- k39's relMSE, by any choice: a few hundred pixels on the glass knight. One guess was measured and is not
+  it: a path that leaves a matte surface, bends through the glass and meets a lamp is given its full weight,
+  beside the shadow ray that already passes glass. With that light left out (an experiment, not kept) the
+  mean falls 0.2% in k39 and 0.01% in k00, and relMSE at 16 paths goes from 1.11 to 1.02: those paths carry
+  next to nothing. What is left is on the knight itself, from the eye -- most likely the lamps seen through
+  it, each a few pixels of a radiance of hundreds; not looked into. athenea-research's ways for such paths
+  (a roughness that grows along the path, a bound on those hits alone, manifold next event estimation) are
+  all for the case the measure ruled out.
 - A dome seen through an opening is still sampled by the cosine over the whole hemisphere; athenea-research
   names a portal (Bitterli 2015) or a histogram of directions a cell, by the same counts.
 - More than 16 lights, a frame with a light tree, the kernel with media, the raster's shading and a bake: the
